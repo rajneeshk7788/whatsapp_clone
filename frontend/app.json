@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "TextPlus",
+    "slug": "textplus-clone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0014"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.textplus.premium"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0014"
+      },
+      "package": "com.textplus.premium"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
